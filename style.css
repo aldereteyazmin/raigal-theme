@@ -1,0 +1,16 @@
+/*
+Theme Name:        RAIGAL
+Theme URI:         http://localhost/aldereteyazmin/
+Author:            Yazmin Alderete
+Description:       Tema a medida para RAIGAL, tienda de yerba, mates y accesorios. Home dinámica con WooCommerce (filtro de productos por AJAX y combos), páginas estáticas "El mate" y "Nuestra historia" y página de contacto. Diseño adaptable a escritorio, tablet y celular.
+Version:           1.0.0
+Requires at least: 6.5
+Tested up to:      7.1
+Requires PHP:      7.4
+License:           GNU General Public License v2 or later
+License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       raigal
+Tags:              e-commerce, custom-menu, featured-images, translation-ready
+
+Los estilos del sitio están en assets/css/main.css (se cargan desde functions.php).
+*/
